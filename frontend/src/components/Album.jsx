@@ -18,7 +18,7 @@ export function Album({ data }) {
 
                     <div className={styles.links}>
                         <a
-                            href="https://open.spotify.com/"
+                            href={data.spotify}
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Слушать на Spotify"
@@ -32,7 +32,7 @@ export function Album({ data }) {
                         </a>
 
                         <a
-                            href="https://music.yandex.ru/"
+                            href={data.yandex}
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Слушать в Яндекс.Музыке"
@@ -41,6 +41,36 @@ export function Album({ data }) {
                             <img
                                 src="/yandex1.png"
                                 alt="Яндекс.Музыка"
+                                className={styles.badgeImage}
+                            />
+                        </a>
+
+                        <a
+                            href={data.itunes}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Apple Music / iTunes"
+                            className={styles.linkBadge}
+                        >
+                            <img
+                                src="/apple.png"
+                                alt="Яндекс.Музыка"
+                                className={styles.badgeImage}
+                            />
+                        </a>
+
+                        
+
+                        <a
+                            href={data.vk}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Слушать в VK"
+                            className={styles.linkBadge}
+                        >
+                            <img
+                                src="/VK_logo.png"
+                                alt="VK.Музыка"
                                 className={styles.badgeImage}
                             />
                         </a>

@@ -41,7 +41,7 @@ export function Home() {
               return <div key={i} style={{ height: '1.2rem' }} />;  // пустой блок-разделитель
             }
             if (block.type === 'link') {
-              return <Link key={i} to={block.to} className="link"> {block.text} </Link>;
+              return <span> <Link key={i} to={block.to} className="link">{block.text}</Link> </span>;
             }
             return null;
           })}

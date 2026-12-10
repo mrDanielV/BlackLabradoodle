@@ -4,19 +4,22 @@
     {
       "name": "Lite Smile",
       "img": "liteSmile.jpg",
+      "yandex": "https://music.yandex.ru/album/45421658",
+      "spotify": "https://open.spotify.com/album/61Bj21mMkbjf1qAo6RemFJ",
+      "vk": "https://m.vk.ru/music/album/-2000448226_30448226_27d0fd806631f5e0f2",
+      "itunes": "https://music.apple.com/us/album/lite-smile/6844523550",
       "tracks": [
         { "name": "Lite Smile"},
         { "name": "Sarcasm"},
         { "name": "Autumn rondo"},
         { "name": "Just Summer"},
         { "name": "Winter's Grin"},
-        { "name": "Hallelujah"},
         { "name": "Romance Anonimo"},
         { "name": "The House of The Rising Sun"}
       ]
     },
     {
-      "name": "Dark Angel (single)",
+      "name": "Dark Angel (single) - СКОРО!",
       "img": "darkAngel.jpg",
       "tracks": [
         { "name": "Dark Angel" }
