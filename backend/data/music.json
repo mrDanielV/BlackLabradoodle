@@ -2,6 +2,15 @@
   "success": true,
   "data": [
     {
+      "name": "Band Links (all tracks)",
+      "img1": "",
+      "yandex": "https://music.yandex.ru/artist/27140272",
+      "spotify": "https://open.spotify.com/artist/60HvUw4KWUzbEejzHckPTU",
+      "vk": "https://vk.ru/artist/5150010604584431376",
+      "itunes": "https://music.apple.com/us/artist/black-labradoodle/6843932653",
+      "tracks": []
+    },
+    {
       "name": "Lite Smile",
       "img": "liteSmile.jpg",
       "yandex": "https://music.yandex.ru/album/45421658",
@@ -19,8 +28,12 @@
       ]
     },
     {
-      "name": "Dark Angel (single) - SOON!",
+      "name": "Dark Angel (single)",
       "img": "darkAngel.jpg",
+      "yandex": "https://music.yandex.ru/album/45423477",
+      "spotify": "https://open.spotify.com/album/3O8B409TO4A1AIGnLV05u6",
+      "vk": "https://m.vk.ru/music/album/-2000449904_30449904_8143c7f957c2b549f2",
+      "itunes": "https://music.apple.com/us/album/dark-angel-feat-sophi-v-single/6844535558",
       "tracks": [
         { "name": "Dark Angel" }
       ]

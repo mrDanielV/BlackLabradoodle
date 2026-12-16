@@ -53,6 +53,7 @@
 
 .links {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 12px;
   margin: 10px;
@@ -60,6 +61,7 @@
 
 .linkBadge {
   display: inline-flex;
+  width: 132px;
   border-radius: 8px;
   overflow: hidden;
   line-height: 0;
@@ -90,7 +92,7 @@
   /* Порядок: название → картинка → ссылки (+ треки скрыты) */
   .albumBody {
     display: contents;   /* даём order-ам работать по детям */
-}
+  }
 
   .albumName {
     order: 1;
@@ -110,6 +112,10 @@
 
   .albumList {
     display: none;
+  }
+
+  .badgeImage {
+    height: 36px;
   }
 }
 

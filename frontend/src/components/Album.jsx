@@ -6,7 +6,7 @@ export function Album({ data }) {
     return (
         <div className={styles.album}>
             <div className={styles.albumInfo}>
-                <img src={data.img} alt={styles.albumName} className={styles.albumImage} />
+                {data.img && <img src={data.img} alt={styles.albumName} className={styles.albumImage} /> }
                 <div className={styles.albumBody}>
                     <h2 className={styles.albumName}>{data.name}</h2>
 
@@ -25,7 +25,7 @@ export function Album({ data }) {
                             className={styles.linkBadge}
                         >
                             <img
-                                src="/spotify1.png"
+                                src="/spotify1.png?v=2"
                                 alt="Spotify"
                                 className={styles.badgeImage}
                             />
@@ -39,7 +39,7 @@ export function Album({ data }) {
                             className={styles.linkBadge}
                         >
                             <img
-                                src="/yandex1.png"
+                                src="/yandex1.png?v=2"
                                 alt="Яндекс.Музыка"
                                 className={styles.badgeImage}
                             />
@@ -53,7 +53,7 @@ export function Album({ data }) {
                             className={styles.linkBadge}
                         >
                             <img
-                                src="/apple.png"
+                                src="/apple.png?v=2"
                                 alt="Яндекс.Музыка"
                                 className={styles.badgeImage}
                             />
@@ -69,7 +69,7 @@ export function Album({ data }) {
                             className={styles.linkBadge}
                         >
                             <img
-                                src="/VK_logo.png"
+                                src="/VK_logo.png?v=2"
                                 alt="VK.Музыка"
                                 className={styles.badgeImage}
                             />
